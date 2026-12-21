@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background: #24124a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ffcc70;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.home {
+    background: linear-gradient(135deg, #38216b, #9564c5);
+    color: white;
+    padding: 130px 20px;
+}
+
+.home h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.home span {
+    color: #ffdf80;
+}
+
+.home p {
+    margin: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffcc70;
+    color: #24124a;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #38216b;
+}
+
+.home h1 {
+    color: white;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skills div {
+    background: #38216b;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+button {
+    background: #38216b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #24124a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
